@@ -1517,6 +1517,661 @@
         "note": "Нема увид во издадено одобрение за градба.",
         "source": ""
       }
+    },
+    {
+      "id": "N3397-3526-1",
+      "title": "Катастарски наведена парцела 3526/1",
+      "location": "Кучково · КП 3526/1",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 3316,
+      "price_eur": 165800,
+      "date_ad": "23.11.2026",
+      "checked": "2026-12-25",
+      "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-zemjishte-so-6-parceli-vo-3397",
+      "claims": "А4 според оглас; Една од шесте понудени парцели; КП наведен во огласот. Достапноста и инфраструктурата непотврдени.; Понуда видлива на изворот; актуелна продажба и права непотврдени.",
+      "kp": "3526/1",
+      "ko": "Кучково (според оглас, непотврдено)",
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.05694,
+        "lon": 21.305,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13923536"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "А4 според оглас",
+          "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-zemjishte-so-6-parceli-vo-3397"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "",
+        "source": ""
+      }
+    },
+    {
+      "id": "N3397-805-2",
+      "title": "Катастарски наведена парцела 805/2",
+      "location": "Кучково · КП 805/2",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 1198,
+      "price_eur": 41930,
+      "date_ad": "23.11.2026",
+      "checked": "2026-12-25",
+      "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-zemjishte-so-6-parceli-vo-3397",
+      "claims": "А4 според оглас; Една од шесте понудени парцели; КП наведен во огласот. Достапноста и инфраструктурата непотврдени.; Понуда видлива на изворот; актуелна продажба и права непотврдени.",
+      "kp": "805/2",
+      "ko": "Кучково (според оглас, непотврдено)",
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.05694,
+        "lon": 21.305,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13923536"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "А4 според оглас",
+          "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-zemjishte-so-6-parceli-vo-3397"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "",
+        "source": ""
+      }
+    },
+    {
+      "id": "N3397-996",
+      "title": "Катастарски наведена парцела 996",
+      "location": "Кучково · КП 996",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 1140,
+      "price_eur": 39900,
+      "date_ad": "23.11.2026",
+      "checked": "2026-12-25",
+      "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-zemjishte-so-6-parceli-vo-3397",
+      "claims": "А4 според оглас; Една од шесте понудени парцели; КП наведен во огласот. Достапноста и инфраструктурата непотврдени.; Понуда видлива на изворот; актуелна продажба и права непотврдени.",
+      "kp": "996",
+      "ko": "Кучково (според оглас, непотврдено)",
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.05694,
+        "lon": 21.305,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13923536"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "А4 според оглас",
+          "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-zemjishte-so-6-parceli-vo-3397"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "",
+        "source": ""
+      }
+    },
+    {
+      "id": "N3397-4135",
+      "title": "Катастарски наведена парцела 4135",
+      "location": "Кучково · КП 4135",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 3034,
+      "price_eur": 45510,
+      "date_ad": "23.11.2026",
+      "checked": "2026-12-25",
+      "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-zemjishte-so-6-parceli-vo-3397",
+      "claims": "Нива вон план според оглас; Една од шесте понудени парцели; КП наведен во огласот. Достапноста и инфраструктурата непотврдени.; Понуда видлива на изворот; актуелна продажба и права непотврдени.",
+      "kp": "4135",
+      "ko": "Кучково (според оглас, непотврдено)",
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.05694,
+        "lon": 21.305,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13923536"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "negative",
+          "note": "Нива вон план според оглас",
+          "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-zemjishte-so-6-parceli-vo-3397"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "",
+        "source": ""
+      }
+    },
+    {
+      "id": "N3397-4451",
+      "title": "Катастарски наведена парцела 4451",
+      "location": "Кучково · КП 4451",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 1885,
+      "price_eur": 28275,
+      "date_ad": "23.11.2026",
+      "checked": "2026-12-25",
+      "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-zemjishte-so-6-parceli-vo-3397",
+      "claims": "Нива вон план според оглас; Една од шесте понудени парцели; КП наведен во огласот. Достапноста и инфраструктурата непотврдени.; Понуда видлива на изворот; актуелна продажба и права непотврдени.",
+      "kp": "4451",
+      "ko": "Кучково (според оглас, непотврдено)",
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.05694,
+        "lon": 21.305,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13923536"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "negative",
+          "note": "Нива вон план според оглас",
+          "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-zemjishte-so-6-parceli-vo-3397"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "",
+        "source": ""
+      }
+    },
+    {
+      "id": "N3397-2447",
+      "title": "Катастарски наведена парцела 2447",
+      "location": "Кучково · КП 2447",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 695,
+      "price_eur": 24325,
+      "date_ad": "23.11.2026",
+      "checked": "2026-12-25",
+      "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-zemjishte-so-6-parceli-vo-3397",
+      "claims": "А1 според оглас; Една од шесте понудени парцели; КП наведен во огласот. Достапноста и инфраструктурата непотврдени.; Понуда видлива на изворот; актуелна продажба и права непотврдени.",
+      "kp": "2447",
+      "ko": "Кучково (според оглас, непотврдено)",
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.05694,
+        "lon": 21.305,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13923536"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "А1 според оглас",
+          "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-zemjishte-so-6-parceli-vo-3397"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "",
+        "source": ""
+      }
+    },
+    {
+      "id": "N3896",
+      "title": "Земјиште · Долно Соње",
+      "location": "Долно Соње",
+      "municipality": "Сопиште",
+      "area_m2": 922,
+      "price_eur": 46100,
+      "date_ad": "04.12.2026",
+      "checked": "2026-12-25",
+      "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-922m2-plac-od-922-m-za-3896",
+      "claims": "Директен пристап од улица; Струја на плац; вода до плац; Градежна парцела според оглас; Огласот наведува градежна дозвола; нема увид во документ.; Понуда видлива на изворот; актуелна продажба и права непотврдени.",
+      "type": "listing",
+      "coordinates": null,
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Директен пристап од улица",
+          "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-922m2-plac-od-922-m-za-3896"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Струја на плац; вода до плац",
+          "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-922m2-plac-od-922-m-za-3896"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Градежна парцела според оглас",
+          "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-922m2-plac-od-922-m-za-3896"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "claimed",
+        "note": "Огласот наведува градежна дозвола; нема увид во документ.",
+        "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-922m2-plac-od-922-m-za-3896"
+      }
+    },
+    {
+      "id": "N2294",
+      "title": "Земјиште · Глуво–Бразда",
+      "location": "Глуво–Бразда",
+      "municipality": "Чучер-Сандево",
+      "area_m2": 684,
+      "price_eur": 36000,
+      "date_ad": "23.10.2026",
+      "checked": "2026-12-25",
+      "source": "https://nedviznosti.com.mk/oglasi/oglas/zemjiste-skopje-684m2-gradezhen-plac-od-684-m-2294",
+      "claims": "Асфалт според оглас; Струја и вода; Градежна парцела според оглас; Постоечка куќа 45 m² според огласот; правен статус непотврден.; Понуда видлива на изворот; актуелна продажба и права непотврдени.",
+      "type": "listing",
+      "coordinates": null,
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Асфалт според оглас",
+          "source": "https://nedviznosti.com.mk/oglasi/oglas/zemjiste-skopje-684m2-gradezhen-plac-od-684-m-2294"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Струја и вода",
+          "source": "https://nedviznosti.com.mk/oglasi/oglas/zemjiste-skopje-684m2-gradezhen-plac-od-684-m-2294"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Градежна парцела според оглас",
+          "source": "https://nedviznosti.com.mk/oglasi/oglas/zemjiste-skopje-684m2-gradezhen-plac-od-684-m-2294"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "",
+        "source": ""
+      }
+    },
+    {
+      "id": "N2432",
+      "title": "Земјиште · Радишани",
+      "location": "Радишани",
+      "municipality": "Бутел",
+      "area_m2": 700,
+      "price_eur": 55300,
+      "date_ad": "02.11.2026",
+      "checked": "2026-12-25",
+      "source": "https://nedviznosti.com.mk/sq/oglasi/oglas/zemjiste-skopje-700m2-se-prodava-atraktiven-gradezhen-plac-2432",
+      "claims": "Струја и вода според агент; Градежна парцела според оглас; Агентот наведува дозвола; документ не е проверен.; Понуда видлива на изворот; актуелна продажба и права непотврдени.",
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.05533,
+        "lon": 21.45521,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13918868"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Струја и вода според агент",
+          "source": "https://nedviznosti.com.mk/sq/oglasi/oglas/zemjiste-skopje-700m2-se-prodava-atraktiven-gradezhen-plac-2432"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Градежна парцела според оглас",
+          "source": "https://nedviznosti.com.mk/sq/oglasi/oglas/zemjiste-skopje-700m2-se-prodava-atraktiven-gradezhen-plac-2432"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "claimed",
+        "note": "Агентот наведува дозвола; документ не е проверен.",
+        "source": "https://nedviznosti.com.mk/sq/oglasi/oglas/zemjiste-skopje-700m2-se-prodava-atraktiven-gradezhen-plac-2432"
+      }
+    },
+    {
+      "id": "N4003",
+      "title": "Земјиште · Радишани",
+      "location": "Радишани",
+      "municipality": "Бутел",
+      "area_m2": 739,
+      "price_eur": 48035,
+      "date_ad": "11.12.2026",
+      "checked": "2026-12-25",
+      "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-739m2-gradezhna-parcela-od-739-m-4003",
+      "claims": "Асфалт до парцела; Струја во непосредна близина; вода обезбедена според оглас; Градежна зона според оглас; Понуда видлива на изворот; актуелна продажба и права непотврдени.",
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.05533,
+        "lon": 21.45521,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13918868"
+      },
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Асфалт до парцела",
+          "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-739m2-gradezhna-parcela-od-739-m-4003"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Струја во непосредна близина; вода обезбедена според оглас",
+          "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-739m2-gradezhna-parcela-od-739-m-4003"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Градежна зона според оглас",
+          "source": "https://nedviznosti.com.mk/en/properties/listing/zemjiste-skopje-739m2-gradezhna-parcela-od-739-m-4003"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "",
+        "source": ""
+      }
+    },
+    {
+      "id": "N3656",
+      "title": "Земјиште · Волково · Кисела Јабука",
+      "location": "Волково · Кисела Јабука",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 839,
+      "price_eur": 67120,
+      "date_ad": "29.11.2026",
+      "checked": "2026-12-25",
+      "source": "https://nedviznosti.com.mk/oglasi/oglas/zemjiste-skopje-839m2-plac-za-prodazhba-vo-volkovo-3656",
+      "claims": "Пат според оглас; Струја, вода и канализација наведени; Градежно според оглас; Понуда видлива на изворот; актуелна продажба и права непотврдени.",
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.0442,
+        "lon": 21.34846,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13913876"
+      },
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Пат според оглас",
+          "source": "https://nedviznosti.com.mk/oglasi/oglas/zemjiste-skopje-839m2-plac-za-prodazhba-vo-volkovo-3656"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Струја, вода и канализација наведени",
+          "source": "https://nedviznosti.com.mk/oglasi/oglas/zemjiste-skopje-839m2-plac-za-prodazhba-vo-volkovo-3656"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Градежно според оглас",
+          "source": "https://nedviznosti.com.mk/oglasi/oglas/zemjiste-skopje-839m2-plac-za-prodazhba-vo-volkovo-3656"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "",
+        "source": ""
+      }
+    },
+    {
+      "id": "PO6863L",
+      "title": "Земјиште · Добри Дол",
+      "location": "Добри Дол",
+      "municipality": "Сопиште",
+      "area_m2": 983,
+      "price_eur": 30000,
+      "date_ad": null,
+      "checked": "2026-12-25",
+      "source": "https://propertyone.mk/nedviznosti/plac/sopishte/plac-vo-dobri-dol-id6863l/",
+      "claims": "114 m² пристапен пат вклучени; правото на пат непотврдено; Лесен пристап до струја и вода според агенција; приклучоци непотврдени; Градежен реон според агенција; 869 m² плац + 114 m² учество во пристапен пат. Датум на објава непознат.; Понуда видлива на изворот; актуелна продажба и права непотврдени.",
+      "type": "listing",
+      "coordinates": null,
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "114 m² пристапен пат вклучени; правото на пат непотврдено",
+          "source": "https://propertyone.mk/nedviznosti/plac/sopishte/plac-vo-dobri-dol-id6863l/"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Лесен пристап до струја и вода според агенција; приклучоци непотврдени",
+          "source": "https://propertyone.mk/nedviznosti/plac/sopishte/plac-vo-dobri-dol-id6863l/"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Градежен реон според агенција",
+          "source": "https://propertyone.mk/nedviznosti/plac/sopishte/plac-vo-dobri-dol-id6863l/"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "",
+        "source": ""
+      }
+    },
+    {
+      "id": "R-cmwbiaael00760vmyxaj8hmeb",
+      "title": "Земјиште · Илинден",
+      "location": "Илинден",
+      "municipality": "Илинден",
+      "area_m2": 1000,
+      "price_eur": 40000,
+      "date_ad": null,
+      "checked": "2026-12-25",
+      "source": "https://www.realtor.mk/mk/listing/cmwbiaael00760vmyxaj8hmeb",
+      "claims": "Можност за приклучок на струја, вода и канализација; не е потврдено дека се приклучени; Датум на објава непознат.; Понуда видлива на изворот; актуелна продажба и права непотврдени.",
+      "type": "listing",
+      "coordinates": null,
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Можност за приклучок на струја, вода и канализација; не е потврдено дека се приклучени",
+          "source": "https://www.realtor.mk/mk/listing/cmwbiaael00760vmyxaj8hmeb"
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "",
+        "source": ""
+      }
     }
   ]
 }
