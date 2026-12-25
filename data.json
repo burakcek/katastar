@@ -1,0 +1,1522 @@
+{
+  "updated": "2026-12-25",
+  "records": [
+    {
+      "id": "kuckovo-bilino-2139",
+      "location": "Кучково · Билино",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 2139.0,
+      "price_eur": 8556.0,
+      "date_ad": "21 окт",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/gorce-petrov/prodazhba-na-parczeli-vo-selo-kuchkovo/9039517",
+      "claims": "нива; пат вода урбанизам непознати",
+      "coordinates": {
+        "lat": 42.05694,
+        "lon": 21.305,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13923536"
+      },
+      "type": "listing",
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "kuckovo-bilino-2811",
+      "location": "Кучково · Билино",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 2811.0,
+      "price_eur": 12650.0,
+      "date_ad": "21 окт",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/gorce-petrov/prodazhba-na-parczeli-vo-selo-kuchkovo/9039517",
+      "claims": "две соседни парцели 1911+900; иста објава",
+      "coordinates": {
+        "lat": 42.05694,
+        "lon": 21.305,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13923536"
+      },
+      "type": "listing",
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "kuckovo-mlaka-1000",
+      "location": "Кучково · Млака",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 1000.0,
+      "price_eur": 12000.0,
+      "date_ad": "9 сеп",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/gorce-petrov/atraktivno-zemjishte-vo-kuchkovo-mlaka-so-panoramski-po/9107342",
+      "claims": "панорама околу 650 m н.в.; 300 m неасфалтиран пат според оглас",
+      "coordinates": {
+        "lat": 42.05694,
+        "lon": 21.305,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13923536"
+      },
+      "type": "listing",
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "300 m неасфалтиран пат според оглас; правен пристап непроверен",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/gorce-petrov/atraktivno-zemjishte-vo-kuchkovo-mlaka-so-panoramski-po/9107342"
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "miladinovci-1749",
+      "location": "Миладиновци",
+      "municipality": "Илинден",
+      "area_m2": 1749.25,
+      "price_eur": 34985.0,
+      "date_ad": "26 ноем",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/se-prodava-gradezhno-zemjishte/6043756",
+      "claims": "А1 според продавач; непроверено",
+      "coordinates": {
+        "lat": 41.97849,
+        "lon": 21.64889,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13921648"
+      },
+      "type": "listing",
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "А1 според продавач",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/se-prodava-gradezhno-zemjishte/6043756"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "mralino-500",
+      "location": "Мралино",
+      "municipality": "Илинден",
+      "area_m2": 500.0,
+      "price_eur": 25000.0,
+      "date_ad": "21 апр",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/prodavam-plac/6901940",
+      "claims": "според оглас за куќа; намена и приклучоци непроверени",
+      "coordinates": {
+        "lat": 41.95529,
+        "lon": 21.60051,
+        "precision": "zone",
+        "source": "https://mapcarta.com/N690155478"
+      },
+      "type": "listing",
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Асфалт според продавач",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/prodavam-plac/6901940"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Вода и струја наведени со ознаки во оглас",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/prodavam-plac/6901940"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "За куќа; дозвола наведена со ознака, не е увидено одобрение",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/prodavam-plac/6901940"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "claimed",
+        "note": "Дозвола наведена од продавачот, но нема увид во издадено одобрение.",
+        "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/prodavam-plac/6901940"
+      }
+    },
+    {
+      "id": "kadino-6700",
+      "location": "Кадино",
+      "municipality": "Илинден",
+      "area_m2": 6700.0,
+      "price_eur": 201000.0,
+      "date_ad": "21 окт",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/gradezhno-zemjishte-vo-opshtina-ilinden/6012080",
+      "claims": "според оглас Е1.13 асфалт и можен приклучок; споредбен пример",
+      "coordinates": {
+        "lat": 41.96927,
+        "lon": 21.59699,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13925084"
+      },
+      "type": "listing",
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Асфалт според оглас",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/gradezhno-zemjishte-vo-opshtina-ilinden/6012080"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Можен приклучок според оглас",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/gradezhno-zemjishte-vo-opshtina-ilinden/6012080"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Е1.13 според продавач",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/gradezhno-zemjishte-vo-opshtina-ilinden/6012080"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "kp": "107/1,107/2",
+      "ko": "Кадино",
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "kp1453-mlaka",
+      "type": "reference",
+      "location": "Кучково · Млака",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 760,
+      "price_eur": null,
+      "date_ad": null,
+      "checked": "2026-12-25",
+      "source": "https://e-uslugi.katastar.gov.mk/imotenList/parcela/257335/0/10",
+      "claims": "КП 1453, КО Кучково; култура нива. Картографски приказ, не е јавна исправа. Не е огласена за продажба и не е поврзана со огласот од 1.000 m².",
+      "coordinates": {
+        "lat": 42.05694,
+        "lon": 21.305,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13923536"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "kp": "1453",
+      "ko": "Кучково",
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "6033567",
+      "title": "Плац 513 m²",
+      "location": "Побожје",
+      "municipality": "Чучер-Сандево",
+      "area_m2": 513,
+      "price_eur": null,
+      "date_ad": "18 дек.",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/cucer-sandevo/pobozje-plac-513-m2/6033567",
+      "claims": "Цената е по договор.",
+      "kp": "483",
+      "ko": "Побожје",
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.11196,
+        "lon": 21.43821,
+        "precision": "zone",
+        "source": "https://mapcarta.com/N1854501593"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "6077371",
+      "title": "Две ниви",
+      "location": "Побожје",
+      "municipality": "Чучер-Сандево",
+      "area_m2": 1810,
+      "price_eur": null,
+      "date_ad": "18 дек.",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/cucer-sandevo/pobozje-nivi-1312-m2-i-498-m2/6077371",
+      "claims": "1312+498 m²; цена по договор.",
+      "kp": "604,605",
+      "ko": "Побожје",
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.11196,
+        "lon": 21.43821,
+        "precision": "zone",
+        "source": "https://mapcarta.com/N1854501593"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Ниви",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/cucer-sandevo/pobozje-nivi-1312-m2-i-498-m2/6077371"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "6087717",
+      "title": "Плац 806 m²",
+      "location": "Побожје",
+      "municipality": "Чучер-Сандево",
+      "area_m2": 806,
+      "price_eur": null,
+      "date_ad": "18 дек.",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/cucer-sandevo/pobozje-plac-806-m2/6087717",
+      "claims": "Само индекс, детал недостапен.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.11196,
+        "lon": 21.43821,
+        "precision": "zone",
+        "source": "https://mapcarta.com/N1854501593"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "6033562",
+      "title": "Плац 1113 m²",
+      "location": "Побожје",
+      "municipality": "Чучер-Сандево",
+      "area_m2": 1113,
+      "price_eur": null,
+      "date_ad": "18 дек.",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/cucer-sandevo/pobozje-plac-1113-m2/6033562",
+      "claims": "Само индекс, детал недостапен.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.11196,
+        "lon": 21.43821,
+        "precision": "zone",
+        "source": "https://mapcarta.com/N1854501593"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "9159481",
+      "title": "Парцела 4069 m²",
+      "location": "Кучевиште",
+      "municipality": "Чучер-Сандево",
+      "area_m2": 4069,
+      "price_eur": 163000,
+      "date_ad": "29 сеп.",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/cucer-sandevo/se-prodava-gradezhna-parczela-od-4069m2-vo-kuchevishte-skopje/9159481",
+      "claims": "Само индекс.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.10974,
+        "lon": 21.4183,
+        "precision": "zone",
+        "source": "https://mapcarta.com/N1854501610"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Градежна според наслов",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/cucer-sandevo/se-prodava-gradezhna-parczela-od-4069m2-vo-kuchevishte-skopje/9159481"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "8921186",
+      "title": "Плац 1350 m²",
+      "location": "Зелениково",
+      "municipality": "Зелениково",
+      "area_m2": 1350,
+      "price_eur": 40500,
+      "date_ad": null,
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/zelenikovo/se-prodava-gradezhen-placz-vo-zelenikovo-1350-m2/8921186",
+      "claims": "Само индекс.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 41.88604,
+        "lon": 21.58697,
+        "precision": "zone",
+        "source": "https://mapcarta.com/14004910"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Можен приклучок вода и струја",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/zelenikovo/se-prodava-gradezhen-placz-vo-zelenikovo-1350-m2/8921186"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Наводно урбанизирана зона",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/zelenikovo/se-prodava-gradezhen-placz-vo-zelenikovo-1350-m2/8921186"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "2793147",
+      "title": "Плац со стар објект",
+      "location": "Орешани",
+      "municipality": "Зелениково",
+      "area_m2": 1400,
+      "price_eur": null,
+      "date_ad": "минатата недела според индекс",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/zelenikovo/plac-selo-oresani-skopsko/2793147",
+      "claims": "По договор; легалност на објект непроверена.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 41.89865,
+        "lon": 21.60439,
+        "precision": "zone",
+        "source": "https://mapcarta.com/N685071574"
+      },
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Раскрсница кон Таор",
+          "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/zelenikovo/plac-selo-oresani-skopsko/2793147"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Вода и струја на плац",
+          "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/zelenikovo/plac-selo-oresani-skopsko/2793147"
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "4802224",
+      "title": "Плац 1200 m²",
+      "location": "Орешани",
+      "municipality": "Зелениково",
+      "area_m2": 1200,
+      "price_eur": null,
+      "date_ad": null,
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/zelenikovo/plac-od-1200m2-vo-s-oresani/4802224",
+      "claims": "Индекс; цена непозната.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 41.89865,
+        "lon": 21.60439,
+        "precision": "zone",
+        "source": "https://mapcarta.com/N685071574"
+      },
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Главен пат",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/zelenikovo/plac-od-1200m2-vo-s-oresani/4802224"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Вода и струја на влез; канализација наведена",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/zelenikovo/plac-od-1200m2-vo-s-oresani/4802224"
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "5489087",
+      "title": "Плац 1332 m²",
+      "location": "Сопиште",
+      "municipality": "Сопиште",
+      "area_m2": 1332,
+      "price_eur": 93240,
+      "date_ad": null,
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/sopiste/se-prodava-placz-vo-sopishte-1332-m2/5489087",
+      "claims": "Индекс.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": null,
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Можен приклучок вода и струја",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/sopiste/se-prodava-placz-vo-sopishte-1332-m2/5489087"
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "2698869",
+      "title": "Плац 535 m²",
+      "location": "Ржаничино",
+      "municipality": "Петровец",
+      "area_m2": 535,
+      "price_eur": 10700,
+      "date_ad": null,
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/petrovec/plac-vo-petrovec/2698869",
+      "claims": "Индекс, детал недостапен; за повторна проверка.",
+      "kp": null,
+      "ko": "Ржаничино",
+      "type": "listing",
+      "coordinates": {
+        "lat": 41.92551,
+        "lon": 21.63016,
+        "precision": "zone",
+        "source": "https://mapcarta.com/N690146918"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Градежна; наведена дозвола",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/petrovec/plac-vo-petrovec/2698869"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "claimed",
+        "note": "Дозвола наведена од продавачот, но нема увид во издадено одобрение.",
+        "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/petrovec/plac-vo-petrovec/2698869"
+      }
+    },
+    {
+      "id": "8729283",
+      "title": "Земјоделско со објект",
+      "location": "Идризово",
+      "municipality": "Петровец",
+      "area_m2": 2529,
+      "price_eur": null,
+      "date_ad": "11 фев.",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/petrovec/se-prodava-zemjodelsko-zemjiste-od-2529m2-idrizovo/8729283",
+      "claims": "Објект 152 m²; цена 30 EUR без единица, затоа непозната.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 41.95778,
+        "lon": 21.57424,
+        "precision": "zone",
+        "source": "https://mapcarta.com/N690155943"
+      },
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Близина А4, излез непотврден",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/petrovec/se-prodava-zemjodelsko-zemjiste-od-2529m2-idrizovo/8729283"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Струјомер и пумпа",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/petrovec/se-prodava-zemjodelsko-zemjiste-od-2529m2-idrizovo/8729283"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Земјоделско",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/petrovec/se-prodava-zemjodelsko-zemjiste-od-2529m2-idrizovo/8729283"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "6226241",
+      "title": "Плац 340 m²",
+      "location": "Радишани",
+      "municipality": "Бутел",
+      "area_m2": 340,
+      "price_eur": 17500,
+      "date_ad": "17 дек.",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/butel/se-prodava-atraktiven-placz-vo-radishani/6226241",
+      "claims": "Детална страница.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.05533,
+        "lon": 21.45521,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13918868"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Наведена вода и струја",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/butel/se-prodava-atraktiven-placz-vo-radishani/6226241"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Наведена дозвола",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/butel/se-prodava-atraktiven-placz-vo-radishani/6226241"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "claimed",
+        "note": "Дозвола наведена од продавачот, но нема увид во издадено одобрение.",
+        "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/butel/se-prodava-atraktiven-placz-vo-radishani/6226241"
+      }
+    },
+    {
+      "id": "8785921",
+      "title": "Плац 1027 m²",
+      "location": "Волково",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 1027,
+      "price_eur": 93457,
+      "date_ad": "пред 2 месеци според индекс",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/gjorce-petrov/se-prodava-plac-vo-volkovo-volkovo-placz/8785921",
+      "claims": "Индекс.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.0442,
+        "lon": 21.34846,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13913876"
+      },
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Улица со осветлување",
+          "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/gjorce-petrov/se-prodava-plac-vo-volkovo-volkovo-placz/8785921"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Наведена вода и струја",
+          "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/gjorce-petrov/se-prodava-plac-vo-volkovo-volkovo-placz/8785921"
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "3114432",
+      "title": "Плац 608 m²",
+      "location": "Волково",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 608,
+      "price_eur": 7904,
+      "date_ad": null,
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/gorce-petrov/atraktiven-plac-vo-volkovo-mnogu-povolno/3114432",
+      "claims": "Ниска цена; детал недостапен.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.0442,
+        "lon": 21.34846,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13913876"
+      },
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Асфалт",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/gorce-petrov/atraktiven-plac-vo-volkovo-mnogu-povolno/3114432"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Наведена вода и струја",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/gorce-petrov/atraktiven-plac-vo-volkovo-mnogu-povolno/3114432"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Не е градежна; продавач очекува пренамена",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/gorce-petrov/atraktiven-plac-vo-volkovo-mnogu-povolno/3114432"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "8636649",
+      "title": "Плац за домување",
+      "location": "Радишани",
+      "municipality": "Бутел",
+      "area_m2": 373,
+      "price_eur": 26110,
+      "date_ad": null,
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/butel/placz-za-kuka/8636649",
+      "claims": "Најмал од 3 парцели 373–500 m².",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.05533,
+        "lon": 21.45521,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13918868"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Класа А според оглас",
+          "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/butel/placz-za-kuka/8636649"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "9257730",
+      "title": "Плац 510 m²",
+      "location": "Волково",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 510,
+      "price_eur": 30600,
+      "date_ad": null,
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/gjorce-petrov/placz-vo-volkovo-povolno/9257730",
+      "claims": "Непроверени приклучоци.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.0442,
+        "lon": 21.34846,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13913876"
+      },
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Асфалт",
+          "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/gjorce-petrov/placz-vo-volkovo-povolno/9257730"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Мрежа и водоводна цевка до плац; канализација наведена",
+          "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/gjorce-petrov/placz-vo-volkovo-povolno/9257730"
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "8842395",
+      "title": "Плац 534 m²",
+      "location": "Бардовци",
+      "municipality": "Карпош",
+      "area_m2": 534,
+      "price_eur": 154860,
+      "date_ad": null,
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/karpos/se-prodava-gradezhen-placz-vo-bardovczi/8842395",
+      "claims": "Споредбен пример; индекс.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.02694,
+        "lon": 21.37611,
+        "precision": "zone",
+        "source": "https://mapcarta.com/N470409563"
+      },
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Наведен приватен пат 40 m²",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/karpos/se-prodava-gradezhen-placz-vo-bardovczi/8842395"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Вода и струја до плац",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/karpos/se-prodava-gradezhen-placz-vo-bardovczi/8842395"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Градежно со маркица",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/karpos/se-prodava-gradezhen-placz-vo-bardovczi/8842395"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "5489015",
+      "title": "Плац 970 m²",
+      "location": "Радишани",
+      "municipality": "Бутел",
+      "area_m2": 970,
+      "price_eur": 52000,
+      "date_ad": null,
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/butel/ok195-se-prodava-gradezen-plac-vo-radisani/5489015",
+      "claims": "Индекс; тврдење за делба.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.05533,
+        "lon": 21.45521,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13918868"
+      },
+      "evidence": {
+        "road": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Столб на плац; водовод во близина",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/butel/ok195-se-prodava-gradezen-plac-vo-radisani/5489015"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Градежно според наслов",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/butel/ok195-se-prodava-gradezen-plac-vo-radisani/5489015"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "3163546",
+      "title": "Долче · викендичка според оглас",
+      "location": "Кучково · Долче",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 1200,
+      "price_eur": null,
+      "date_ad": "9 апр.",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/shpallje/vendbanime/toke-fusha-farma/ne-shitje/shkup/gjorce-petrov/mesto-plac-za-vikendica-1200m2-kuckovo/3163546",
+      "claims": "Само индекс; цена непозната.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.05694,
+        "lon": 21.305,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13923536"
+      },
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Веднаш до пат",
+          "source": "https://www.pazar3.mk/shpallje/vendbanime/toke-fusha-farma/ne-shitje/shkup/gjorce-petrov/mesto-plac-za-vikendica-1200m2-kuckovo/3163546"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Вода и струја во близина",
+          "source": "https://www.pazar3.mk/shpallje/vendbanime/toke-fusha-farma/ne-shitje/shkup/gjorce-petrov/mesto-plac-za-vikendica-1200m2-kuckovo/3163546"
+        },
+        "planning": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "5263330",
+      "title": "Плац со можни делби",
+      "location": "Кадино",
+      "municipality": "Илинден",
+      "area_m2": 4400,
+      "price_eur": null,
+      "date_ad": "7 окт.",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/se-prodava-placz-vo-kadino/5263330",
+      "claims": "Делби од 500 m²; сличен оглас не е споен без потврда.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 41.96927,
+        "lon": 21.59699,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13925084"
+      },
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Главна улица кон Мралино",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/se-prodava-placz-vo-kadino/5263330"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Наведени вода, струја и канализација",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/se-prodava-placz-vo-kadino/5263330"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "А1 и дозвола според оглас; нема увид во одобрение за градба",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/se-prodava-placz-vo-kadino/5263330"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "claimed",
+        "note": "Дозвола наведена од продавачот, но нема увид во издадено одобрение.",
+        "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/se-prodava-placz-vo-kadino/5263330"
+      }
+    },
+    {
+      "id": "6043755",
+      "title": "Парцела КП65/4",
+      "location": "Миладиновци",
+      "municipality": "Илинден",
+      "area_m2": 3196.21,
+      "price_eur": 79905.25,
+      "date_ad": "26 ноем.",
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/se-prodava-gradezhno-zemjishte/6043755",
+      "claims": "Делби на 1/2 или 1/3 според продавач; пресметана цена. ВНИМАНИЕ: официјален електронски катастарски приказ на 25.12.2026 за КП65/4, КО Миладиновци покажува 978 m² (градежно неизградено/вештачко неплодно земјиште), наспроти огласените 3196,21 m². Не е утврдена причината. Повторна проверка е задолжителна.",
+      "kp": "65/4",
+      "ko": "Миладиновци",
+      "type": "listing",
+      "coordinates": {
+        "lat": 41.97849,
+        "lon": 21.64889,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13921648"
+      },
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Покрај пат",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/se-prodava-gradezhno-zemjishte/6043755"
+        },
+        "utility": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "А1 според оглас",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/se-prodava-gradezhno-zemjishte/6043755"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "Несогласување на површина во оглас и официјален електронски приказ; не е утврдена причината. Електронскиот приказ не е јавна исправа. Правниот статус останува непроверен.",
+          "source": "https://e-uslugi.katastar.gov.mk/imotenList/parcela/7120901/0/10"
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "official_area_m2": 978,
+      "official_source": "https://e-uslugi.katastar.gov.mk/imotenList/parcela/7120901/0/10",
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    },
+    {
+      "id": "3907038",
+      "title": "Панорамски плац",
+      "location": "Кучково · Долче",
+      "municipality": "Ѓорче Петров",
+      "area_m2": 2384,
+      "price_eur": 71520,
+      "date_ad": null,
+      "checked": "2026-12-25",
+      "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/gjorce-petrov/plac-vo-kuckovo-so-panoramski-pogled-na-celo-skopje/3907038",
+      "claims": "Цена пресметана по 30 €/m²; намена и пат непроверени.",
+      "kp": null,
+      "ko": null,
+      "type": "listing",
+      "coordinates": {
+        "lat": 42.05694,
+        "lon": 21.305,
+        "precision": "zone",
+        "source": "https://mapcarta.com/13923536"
+      },
+      "evidence": {
+        "road": {
+          "status": "claimed",
+          "note": "Асфалт",
+          "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/gjorce-petrov/plac-vo-kuckovo-so-panoramski-pogled-na-celo-skopje/3907038"
+        },
+        "utility": {
+          "status": "claimed",
+          "note": "Столбови и вода според оглас",
+          "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/gjorce-petrov/plac-vo-kuckovo-so-panoramski-pogled-na-celo-skopje/3907038"
+        },
+        "planning": {
+          "status": "claimed",
+          "note": "Зонирање/угостителство според оглас",
+          "source": "https://www.pazar3.mk/ad/real-estate/farms-land/for-sale/skopje/gjorce-petrov/plac-vo-kuckovo-so-panoramski-pogled-na-celo-skopje/3907038"
+        },
+        "legal": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        },
+        "business": {
+          "status": "unknown",
+          "note": "",
+          "source": ""
+        }
+      },
+      "permit": {
+        "status": "unknown",
+        "note": "Нема увид во издадено одобрение за градба.",
+        "source": ""
+      }
+    }
+  ]
+}
