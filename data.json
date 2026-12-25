@@ -5,8 +5,8 @@
       "id": "kuckovo-bilino-2139",
       "location": "Кучково · Билино",
       "municipality": "Ѓорче Петров",
-      "area_m2": 2139.0,
-      "price_eur": 8556.0,
+      "area_m2": 2139,
+      "price_eur": 8556,
       "date_ad": "21 окт",
       "checked": "2026-12-25",
       "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/gorce-petrov/prodazhba-na-parczeli-vo-selo-kuchkovo/9039517",
@@ -55,8 +55,8 @@
       "id": "kuckovo-bilino-2811",
       "location": "Кучково · Билино",
       "municipality": "Ѓорче Петров",
-      "area_m2": 2811.0,
-      "price_eur": 12650.0,
+      "area_m2": 2811,
+      "price_eur": 12650,
       "date_ad": "21 окт",
       "checked": "2026-12-25",
       "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/gorce-petrov/prodazhba-na-parczeli-vo-selo-kuchkovo/9039517",
@@ -105,8 +105,8 @@
       "id": "kuckovo-mlaka-1000",
       "location": "Кучково · Млака",
       "municipality": "Ѓорче Петров",
-      "area_m2": 1000.0,
-      "price_eur": 12000.0,
+      "area_m2": 1000,
+      "price_eur": 12000,
       "date_ad": "9 сеп",
       "checked": "2026-12-25",
       "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/gorce-petrov/atraktivno-zemjishte-vo-kuchkovo-mlaka-so-panoramski-po/9107342",
@@ -156,7 +156,7 @@
       "location": "Миладиновци",
       "municipality": "Илинден",
       "area_m2": 1749.25,
-      "price_eur": 34985.0,
+      "price_eur": 34985,
       "date_ad": "26 ноем",
       "checked": "2026-12-25",
       "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/se-prodava-gradezhno-zemjishte/6043756",
@@ -205,8 +205,8 @@
       "id": "mralino-500",
       "location": "Мралино",
       "municipality": "Илинден",
-      "area_m2": 500.0,
-      "price_eur": 25000.0,
+      "area_m2": 500,
+      "price_eur": 25000,
       "date_ad": "21 апр",
       "checked": "2026-12-25",
       "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/prodavam-plac/6901940",
@@ -255,8 +255,8 @@
       "id": "kadino-6700",
       "location": "Кадино",
       "municipality": "Илинден",
-      "area_m2": 6700.0,
-      "price_eur": 201000.0,
+      "area_m2": 6700,
+      "price_eur": 201000,
       "date_ad": "21 окт",
       "checked": "2026-12-25",
       "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/ilinden/gradezhno-zemjishte-vo-opshtina-ilinden/6012080",
@@ -935,54 +935,54 @@
     },
     {
       "id": "6226241",
-      "title": "Плац 340 m²",
-      "location": "Радишани",
+      "title": "Плац 340 м² · КП 160/11",
+      "location": "Радишани · Садов Рид",
       "municipality": "Бутел",
       "area_m2": 340,
       "price_eur": 17500,
       "date_ad": "17 дек.",
       "checked": "2026-12-25",
       "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/butel/se-prodava-atraktiven-placz-vo-radishani/6226241",
-      "claims": "Детална страница.",
-      "kp": null,
-      "ko": null,
+      "claims": "340 м² се совпаѓаат со официјалниот електронски катастарски приказ од 25.12.2026; место Садов Рид, градежно неизградено земјиште. Граници и пристапна траса визуелно се совпаѓаат со слика 6 од огласот (стара снимка од 2022). GPS е визуелно избрана точка во парцелата, не геодетски центар. Официјалниот приказ има и 4 записи за делови од објект A1-1, вкупно 136 м²; потребна проверка на статус, постоење и право на располагање. Не е јавна исправа.",
+      "kp": "160/11",
+      "ko": "Радишани",
       "type": "listing",
       "coordinates": {
-        "lat": 42.05533,
-        "lon": 21.45521,
-        "precision": "zone",
-        "source": "https://mapcarta.com/13918868"
+        "lat": 42.079655,
+        "lon": 21.4464,
+        "precision": "exact",
+        "source": "https://e-uslugi.katastar.gov.mk/imotenList/parcela/7133568/0/10"
       },
       "evidence": {
         "road": {
-          "status": "unknown",
-          "note": "",
-          "source": ""
+          "status": "claimed",
+          "note": "Огласот наведува асфалт; во катастарска ортофото карта видлива е траса до граница на парцелата, но видот на патот и правниот пристап/службеност не се документарно потврдени.",
+          "source": "https://e-uslugi.katastar.gov.mk/imotenList/parcela/7133568/0/10"
         },
         "utility": {
           "status": "claimed",
-          "note": "Наведена вода и струја",
+          "note": "Според продавачот: струја, вода и телефон; не се видени согласности или сметки за приклучок.",
           "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/butel/se-prodava-atraktiven-placz-vo-radishani/6226241"
         },
         "planning": {
           "status": "claimed",
-          "note": "Наведена дозвола",
-          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/butel/se-prodava-atraktiven-placz-vo-radishani/6226241"
+          "note": "Официјален електронски приказ: градежно неизградено земјиште, наведени записи за објект A1-1. Не е проверен важечки урбанистички план, градежни параметри или издадено одобрение.",
+          "source": "https://e-uslugi.katastar.gov.mk/imotenList/parcela/7133568/0/10"
         },
         "legal": {
           "status": "unknown",
-          "note": "",
-          "source": ""
+          "note": "Површината на парцелата е потврдена на 340 м². Земјиште и делови од објект во одделни имотни записи; треба актуелен службен документ за право, товари и дали продавачот располага со сите права.",
+          "source": "https://e-uslugi.katastar.gov.mk/imotenList/parcela/7133568/0/10"
         },
         "business": {
           "status": "unknown",
-          "note": "",
-          "source": ""
+          "note": "Понудена цена 17.500 € (51,47 €/м²), со потенцијал за домување според огласот; потребни официјални услови, трошоци и споредливи понуди.",
+          "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/butel/se-prodava-atraktiven-placz-vo-radishani/6226241"
         }
       },
       "permit": {
         "status": "claimed",
-        "note": "Дозвола наведена од продавачот, но нема увид во издадено одобрение.",
+        "note": "Продавачот тврди дека има градежна дозвола, но нема увид во издадено/важечко одобрение за конкретната парцела.",
         "source": "https://www.pazar3.mk/oglas/zivealista/placovi-nivi-farmi/prodazba/skopje/butel/se-prodava-atraktiven-placz-vo-radishani/6226241"
       }
     },
